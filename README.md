@@ -1,4 +1,4 @@
-#Titanic Dataset Analysis
+# Titanic Dataset Analysis
 
 ## Project Overview
 This project analyses the Titanic passenger dataset using Python to understand survival patterns based on gender, passenger class, age group and embarkation port.
