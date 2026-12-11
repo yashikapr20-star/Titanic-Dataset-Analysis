@@ -42,5 +42,5 @@ The analysis identified different survival patterns among passenger groups. Data
 ## Project Status
 Successfully Completed.
 
-Author
+## Author
 Yashika P
